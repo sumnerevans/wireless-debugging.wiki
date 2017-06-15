@@ -9,7 +9,10 @@ These are the instructions for deploying the web server. Installation instructio
 
 ### Manual Installation (Not Recommended)
 1. Install Python 3, Pip3, and Ruby.
-2. Clone the repository `git clone https://github.com/sumnerevans/wireless-debugging.git`
+2. Clone the repository
+
+    git clone https://github.com/sumnerevans/wireless-debugging.git
+
 3. In the `server` directory run the following commands:
     - `pip3 install -r requirements.txt`
     - `gem install **panini.gem**`
