@@ -1,4 +1,4 @@
-# Server Setup
+# Manual Install
 
 1. Install Python 3, Ruby, and NodeJS.
 2. Clone this repository:
