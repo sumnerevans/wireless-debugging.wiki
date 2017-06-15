@@ -12,6 +12,7 @@ Colorado School of Mines for the CSCI-370 course.
 - [Usage](Usage)
     - [Deployment](Deployment)
 - [Development Environment Setup](Development-Environment-Setup)
+    - [Project Structure](Project-Structure)
     - [Running Tests](Running-Tests)
 - [Interfaces](Interfaces)
     - [User Management Interface](User-Management-Interface)
