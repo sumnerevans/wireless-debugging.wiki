@@ -3,6 +3,7 @@
 - [Usage](Usage)
 - [Development Environment Setup](Development-Environment-Setup)
     - [Running Tests](Running-Tests)
+- [Deployment](Deployment)
 - [Interfaces](Interfaces)
     - [User Management Interface](User-Management-Interface)
     - [Datastore Interface](Datastore-Interface)
