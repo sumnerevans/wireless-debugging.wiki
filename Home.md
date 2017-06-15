@@ -1,6 +1,5 @@
 Welcome to the wireless-debugging wiki!
 
-- [Installation](Installation)
 - [Usage](Usage)
     - [Deployment](Deployment)
 - [Development Environment Setup](Development-Environment-Setup)
