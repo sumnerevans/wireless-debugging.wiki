@@ -8,7 +8,7 @@
     - [User Management Interface](User-Management-Interface)
     - [Datastore Interface](Datastore-Interface)
 - [Parsing Library](Parsing-Library)
-- [Mobile API](Mobile-API)
+- [Mobile Library](Mobile-Library)
     - [Android](Android)
     - [iOS](iOS)
 - [Samples](Samples)
