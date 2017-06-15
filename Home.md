@@ -3,6 +3,7 @@ Welcome to the wireless-debugging wiki!
 - [Installation](../Installation)
 - [Usage](../Usage)
 - [Development Environment Setup](../Development-Environment-Setup)
+    - [Running Tests](../Running-Tests)
 - [Interfaces](../Interfaces)
     - [User Management Interface](../User-Management-Interface)
     - [Datastore Interface](../Datastore-Interface)
