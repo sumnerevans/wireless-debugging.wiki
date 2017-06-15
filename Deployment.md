@@ -1,3 +1,29 @@
-# Docker
-1. Pull the [Docker image](https://hub.docker.com/r/jsve/wireless-debug/): `docker pull jsve/wireless-debug`
-2. Run the Docker image: `docker run -p 80:80 jsve/wireless-debug`
+The web server component may be deployed onto several platforms.
+
+## Deploying on Your Own Machine
+
+### Docker
+1. Install Docker.
+2. Pull the [Docker image](https://hub.docker.com/r/jsve/wireless-debug/): `docker pull jsve/wireless-debug`
+3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debug`
+
+### Manual Installation (Not Recommended)
+1. Install Python 3 and Pip3.
+2. Install Ruby.
+3. clone the repository `git clone https://github.com/sumnerevans/wireless-debugging.git`
+4. In the server/ directory run the following commands:
+    - `pip3 install -r requirements.txt`
+    - `gem install **panini.gem**`
+    - `compass compile`
+5. Run the server using `sudo ./widb_server.py`
+6. Verify that the server is running by going to `localhost` in your browser.
+
+## Deploying Onto Cloud Platforms
+
+### AWS (TODO)
+1. Start an EC2 instance running your preferred Linux platform.
+2. Follow either the Docker or Manual Installation instructions.
+
+### Google App Engine (TODO)
+1. Start a Compute Engine instance running your preferred Linux platform.
+2. Follow either the Docker or Manual Installation instructions.
