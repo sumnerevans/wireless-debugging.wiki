@@ -1,5 +1,4 @@
 # [Wireless Debug](../wiki)
-- [Installation](Installation)
 - [Usage](Usage)
     - [Deployment](Deployment)
 - [Development Environment Setup](Development-Environment-Setup)
