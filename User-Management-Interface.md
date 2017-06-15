@@ -1,6 +1,6 @@
 ## Overview
 The user management interface is what determines where mobile devices send their logs. The interface defines how the user is identified, how their API Key is generated, how their API key is stored, and who receives logs from which mobile devices. This enables the user to tailor the server to their needs, whether it be security, scalability, or convenience.
-More details of the User Management Interface may be found in the [Design Document](TODO: Goto docs).
+More details of the User Management Interface may be found in the [Design Document](https://TODO.Goto.docs).
 
 ## Interactions
 - When the user goes to the Wireless Debug website, the User Management Interface is called to determine whether or not the user is logged in.
