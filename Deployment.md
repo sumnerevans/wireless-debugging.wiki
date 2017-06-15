@@ -1,4 +1,4 @@
-The web server component may be deployed onto several platforms.
+These are the instructions for deploying the web server. Installation instructions are available for several platforms.
 
 ## Deploying on Your Own Machine
 
