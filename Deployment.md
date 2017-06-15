@@ -8,8 +8,7 @@ The web server component may be deployed onto several platforms.
 3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debug`
 
 ### Manual Installation (Not Recommended)
-1. Install Python 3 and Pip3.
-2. Install Ruby.
+1. Install Python 3, Pip3, and Ruby.
 3. clone the repository `git clone https://github.com/sumnerevans/wireless-debugging.git`
 4. In the server/ directory run the following commands:
     - `pip3 install -r requirements.txt`
