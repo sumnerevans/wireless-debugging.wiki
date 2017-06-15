@@ -49,4 +49,4 @@ In order to implement a user management interface, the following functions must 
 * **Arguments:**
     * api_key: the API Key for which to find associated sessions
     * websocket_connections: a list of WebSocket connections to Web UIs connected to the Web App Backend
-* **Returns:** a list of WebSocket connections to send the logs to (this should be a subset of the websockets_connections list).
+* **Returns:** a list of WebSocket connections to send the logs to (this should be a subset of the websocket_connections list).
