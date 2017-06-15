@@ -14,10 +14,10 @@ More details of the User Management Interface may be found in the [Design Docume
 ## Implementation
 In order to implement a user management interface, the following functions must be implemented:
 
-**get_login_ui(base_url)**
+**get_login_ui()**
 * **Purpose:** generate an HTML UI to show on the login page.
 * **Arguments:**
-    * base_url: the base URL for the app for example, “https://wireless.debug/”
+    * None
 * **Returns:** a string with the HTML for the login UI. This HTML should include an HTML form which posts to the login URL (See Section 6.2).
  
 **is_user_logged_in(request)**
