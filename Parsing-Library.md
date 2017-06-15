@@ -1,0 +1,1 @@
+The parsing library is a Python library which provides functions to parse raw logs into log entries (as Python `dict`s) and to convert those log entries to HTML.
