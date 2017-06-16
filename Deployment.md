@@ -26,6 +26,6 @@ These are the instructions for deploying the web server. Installation instructio
 1. Start an EC2 instance running your preferred Linux platform.
 2. Follow either the Docker or Manual Installation instructions.
 
-### Google App Engine (TODO)
+### Google Compute Engine (TODO)
 1. Start a Compute Engine instance running your preferred Linux platform.
 2. Follow either the Docker or Manual Installation instructions.
