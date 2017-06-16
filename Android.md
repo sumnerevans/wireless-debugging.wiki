@@ -6,15 +6,14 @@
 
 2. Create a new string resource file and add the following fields, replacing server and key with the appropriate values:
 
-    `<string name="wireless_debug_server">server</string>`
+       <string name="wireless_debug_server">server</string>
+       <string name="wireless_debug_api_key">key</string>
 
-    `<string name="wireless_debug_api_key">key</string>`
+    Note: Creating a file to store your information is not required but is recommended in order to keep your information private. Do not add the file to your source control.
 
-Note: Creating a file to store your information is not required but is recommended in order to keep your information private.  Do not add the file to your source control.
+3. Start WirelessDebugger when your app starts by adding this line to your launcher activity’s `onCreate` method:
 
-3. Start WirelessDebugger when your app starts by adding this line to your launcher activity’s onCreate method:
-
-    `WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext());`
+       WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext());
 
 Now, when your app starts Wireless Debugger will automatically start logging.
 
@@ -23,4 +22,4 @@ Wireless Debugger can also be given a time interval as an argument.  The time in
 
 Example: Sending logs every 1 second
 
-`WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext(), 1000);`
+    WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext(), 1000);
