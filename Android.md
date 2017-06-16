@@ -1,6 +1,3 @@
-
-
-
 ### Android - Using the Library in your app
 1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your build.gradle
 
