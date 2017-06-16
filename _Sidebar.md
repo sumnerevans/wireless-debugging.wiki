@@ -1,5 +1,5 @@
 # [Wireless Debug](../wiki)
-- [Usage](Usage)
+- [Getting Started](Getting Started)
     - [Deployment](Deployment)
 - [Parsing Library](Parsing-Library)
 - [Mobile Library](Mobile-Library)
