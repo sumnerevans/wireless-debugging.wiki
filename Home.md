@@ -9,7 +9,7 @@ This project was done under supervision of Google and was sponsored by the
 Colorado School of Mines for the CSCI-370 course.
 
 ## Table of Contents
-- [Usage](Usage)
+- [Getting Started](Getting Started)
     - [Deployment](Deployment)
 - [Parsing Library](Parsing-Library)
 - [Mobile Library](Mobile-Library)
