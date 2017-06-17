@@ -3,9 +3,11 @@ These are the instructions for deploying the web server. Installation instructio
 ## Deploying on Your Own Machine
 
 ### Docker (Recommended)
+**Note:** You may have to prepend `sudo` on these commands to run them with elevated privileges.
+
 1. Install Docker.
 2. Pull the [Docker image](https://hub.docker.com/r/jsve/wireless-debugging/): `docker pull jsve/wireless-debugging`
-3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debuggng`
+3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debugging`
 
 ### Manual Installation
 1. Install Python 3, Pip3, and Ruby.
