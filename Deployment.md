@@ -33,5 +33,5 @@ These are the instructions for deploying the web server. Installation instructio
 2. Follow either the Docker or Manual Installation instructions.
 
 ### Google Compute Engine
-1. Start a Compute Engine VM instance running your preferred Linux platform.
+1. Start a Compute Engine VM instance running your preferred Linux platform. See [Creating and Starting an Instance](https://cloud.google.com/compute/docs/instances/create-start-instance).
 2. Follow either the Docker or Manual Installation instructions.
