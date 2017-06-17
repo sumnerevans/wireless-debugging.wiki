@@ -19,7 +19,7 @@ Command line arguments override any configuration from a configuration file.
 
 **Note for Docker:** You can pass these arguments after specifying the container to run:
 
-    sudo docker run -p 80:80 jsve/wireless-debugging -d 'mongo_datastore_interface.MongoDatastoreInterface()'
+    docker run -p 80:80 jsve/wireless-debugging -d 'mongo_datastore_interface.MongoDatastoreInterface()'
 
 ## Configuration File
 The configuration file must be in YAML format. The default configuration file is `config.yaml`. A sample configuration file is provided in `server/sample-config.yaml` Here is an example `config.yaml` file:
