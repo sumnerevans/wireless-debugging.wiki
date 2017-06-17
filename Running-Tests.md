@@ -1,3 +1,5 @@
+Make sure you follow the steps in [Development Environment Setup](Development-Environment-Setup) before proceeding.
+
 ## Python
 1. `cd` into the `server` directory.
 2. Run `pytest`. You can run `pytest -vv` for more verbose output.
@@ -10,4 +12,5 @@
 IN PROGRESS
 
 ## JavaScript
-IN PROGRESS
+1. `cd` to the `server/js` directory.
+2. Run `mocha`.
