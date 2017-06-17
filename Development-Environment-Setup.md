@@ -23,7 +23,8 @@
 8. Run `./widb_server.py` (you may have to prepend `sudo` to bind to port 80) and go to `localhost` in your browser.
 
 ## With Docker Compose
-1. Install [Docker Compose](https://docs.docker.com/compose/install/): `pip install docker-compose`. (*Note: you might need to use `sudo` to run with elevated privileges.*)
+**Note:** you might need to run some of these commands using `sudo`.
+1. Install [Docker Compose](https://docs.docker.com/compose/install/): `pip install docker-compose`.
 2. Clone the repository.
 3. Run `docker-compose build`
 4. Run `docker-compose up`
