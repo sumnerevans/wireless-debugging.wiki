@@ -11,6 +11,7 @@ Colorado School of Mines for the CSCI-370 course.
 ## Table of Contents
 - [Getting Started](Getting-Started)
     - [Deployment](Deployment)
+    - [Configuration](Configuration)
 - [Parsing Library](Parsing-Library)
 - [Mobile Library](Mobile-Library)
     - [Android](Android)
