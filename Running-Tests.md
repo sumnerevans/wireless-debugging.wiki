@@ -8,9 +8,9 @@ Make sure you follow the steps in [Development Environment Setup](Development-En
 1. `cd` into the `mobile/android/WirelessDebugger` directory.
 2. Run `./gradlew build connectedCheck`.
 
-## iOS
-IN PROGRESS
-
 ## JavaScript
 1. `cd` to the `server` directory.
 2. Run `mocha js/test`.
+
+## iOS
+IN PROGRESS
