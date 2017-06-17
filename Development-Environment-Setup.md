@@ -1,4 +1,4 @@
-# Manual Install
+## Manual Install
 
 1. Install Python 3, Ruby, and NodeJS.
 2. Clone this repository:
@@ -12,8 +12,12 @@
 
 5. Install the necessary Python libraries. You can use `pip3 install -r requirements.txt` or use the following command:
 
-       pip3 install kajiki bottle markupsafe requests gevent gevent-websocket PyYaml
+       pip3 install requirements.txt
 
-6. Run `compass compile` to compile the SASS to CSS.
+6. Install the necessary NodeJS tools:
 
-7. Run `./widb_server.py` (you may have to prepend `sudo` to bind to port 80) and go to `localhost` in your browser.
+       nmp install
+
+7. Run `compass compile` to compile the SASS to CSS.
+
+8. Run `./widb_server.py` (you may have to prepend `sudo` to bind to port 80) and go to `localhost` in your browser.
