@@ -1,6 +1,7 @@
 # [Wireless Debug](../wiki)
 - [Getting Started](Getting-Started)
     - [Deployment](Deployment)
+    - [Configuration](Configuration)
 - [Parsing Library](Parsing-Library)
 - [Mobile Library](Mobile-Library)
     - [Android](Android)
