@@ -29,9 +29,9 @@ These are the instructions for deploying the web server. Installation instructio
 ## Deploying Onto Cloud Platforms
 
 ### AWS
-1. Start an EC2 instance running your preferred Linux platform.
+1. Start an EC2 instance running your preferred Linux platform. See [Getting Started with Amazon EC2 Linux Instances](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html).
 2. Follow either the Docker or Manual Installation instructions.
 
 ### Google Compute Engine
-1. Start a Compute Engine instance running your preferred Linux platform.
+1. Start a Compute Engine VM instance running your preferred Linux platform.
 2. Follow either the Docker or Manual Installation instructions.
