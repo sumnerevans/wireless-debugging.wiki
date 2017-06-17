@@ -1,4 +1,4 @@
-Welcome to the wireless-debugging wiki!
+Welcome to the Wireless Debugging wiki!
 
 ## About Wireless Debug
 This is a student project by CS students at Colorado School of Mines. The goal
