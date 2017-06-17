@@ -11,6 +11,3 @@ Make sure you follow the steps in [Development Environment Setup](Development-En
 ## JavaScript
 1. `cd` to the `server` directory.
 2. Run `mocha js/test`.
-
-## iOS
-IN PROGRESS
