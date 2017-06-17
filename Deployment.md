@@ -5,6 +5,8 @@ These are the instructions for deploying the web server. Installation instructio
 ### Docker (Recommended)
 **Note:** You may have to prepend `sudo` on these commands to run them with elevated privileges.
 
+**Note:** See [Server Configuration](Server-Configuration) for details on how to use the CLI.
+
 1. Install Docker.
 2. Pull the [Docker image](https://hub.docker.com/r/jsve/wireless-debugging/): `docker pull jsve/wireless-debugging`
 3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debugging`
@@ -21,7 +23,7 @@ These are the instructions for deploying the web server. Installation instructio
        gem install **panini.gem**
        compass compile
 
-4. Run the server using `sudo ./widb_server.py`
+4. Run the server using `sudo ./widb_server.py`. **Note:** See [Server Configuration](Server-Configuration) for details on how to use the CLI.
 5. Verify that the server is running by going to `localhost` in your browser.
 
 ## Deploying Onto Cloud Platforms
