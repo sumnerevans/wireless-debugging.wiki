@@ -12,5 +12,5 @@ Make sure you follow the steps in [Development Environment Setup](Development-En
 IN PROGRESS
 
 ## JavaScript
-1. `cd` to the `server/js` directory.
-2. Run `mocha`.
+1. `cd` to the `server` directory.
+2. Run `mocha js/test`.
