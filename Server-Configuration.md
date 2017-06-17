@@ -1,7 +1,6 @@
-There are two ways to configure the Wireless Debug server: the command line, and the `config.yaml` file.
+There are two ways to configure the Wireless Debug server: the command line, and the `config.yaml` file. Command line arguments override any configuration from a configuration file.
 
 ## Command Line Arguments
-Command line arguments override any configuration from a configuration file.
 
     usage: widb_server.py [-h] [-c CONFIG] [--hostname HOSTNAME] [-p PORT]
                       [-u USER_MANAGEMENT_INTERFACE] [-d DATASTORE_INTERFACE]
