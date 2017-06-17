@@ -2,12 +2,12 @@ These are the instructions for deploying the web server. Installation instructio
 
 ## Deploying on Your Own Machine
 
-### Docker
+### Docker (Recommended)
 1. Install Docker.
 2. Pull the [Docker image](https://hub.docker.com/r/jsve/wireless-debug/): `docker pull jsve/wireless-debug`
 3. Run the Docker image: `docker run -p 80:80 jsve/wireless-debug`
 
-### Manual Installation (Not Recommended)
+### Manual Installation
 1. Install Python 3, Pip3, and Ruby.
 2. Clone the repository
 
@@ -24,10 +24,10 @@ These are the instructions for deploying the web server. Installation instructio
 
 ## Deploying Onto Cloud Platforms
 
-### AWS (TODO)
+### AWS
 1. Start an EC2 instance running your preferred Linux platform.
 2. Follow either the Docker or Manual Installation instructions.
 
-### Google Compute Engine (TODO)
+### Google Compute Engine
 1. Start a Compute Engine instance running your preferred Linux platform.
 2. Follow either the Docker or Manual Installation instructions.
