@@ -123,5 +123,5 @@ de-aliased app names, respectively.
 
 ## Additional Information
 
-- [Design Document](../tree/tree/master/docs/DesignDocument.pdf)
-- [Server Library Datastore](../tree/tree/master/docs/ServerLibraryDatastore.pdf)
+- [Design Document](../tree/master/docs/DesignDocument.pdf)
+- [Server Library Datastore](../tree/master/docs/ServerLibraryDatastore.pdf)
