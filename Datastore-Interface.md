@@ -123,5 +123,5 @@ de-aliased app names, respectively.
 
 ## Additional Information
 
-- Design Document: [Datastore Interface](TODO CHANGE)
-- Server Datastore Interface: [Server Library Datastore](TODO CHANGE)
+- [Design Document](../../blob/master/docs/DesignDocument.pdf)
+- [Server Library Datastore](../../blob/master/docs/ServerLibraryDatastore.pdf)
