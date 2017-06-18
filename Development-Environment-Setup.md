@@ -28,3 +28,7 @@
 2. Clone the repository.
 3. Run `docker-compose build`
 4. Run `docker-compose up`
+
+## Where to go from Here
+- Understand the [Project Structure](Project-Structure)
+- Learn how to [Run Tests](Running-Tests)
