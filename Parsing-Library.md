@@ -2,10 +2,9 @@ The parsing library is a Python library which provides functions to parse raw lo
 
 The Parsing Library exposes a single class: `LogParser`. This class has two public static functions:
 
-**`parse (raw_log_data, type_file)`**
+**`parse (raw_log_data)`**
 - **Arguments:**
     - `raw_log_data (string)`: the raw log data from the Mobile API.
-    - `type_file`: The type of return value. Default is ‘dict’. Return types explained in detail below.
 
 - **Returns:**
     - `dict`: A Python list of Log Entry dictionaries, each of which have the following fields:
