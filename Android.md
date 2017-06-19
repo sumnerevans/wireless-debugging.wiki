@@ -19,10 +19,10 @@ Now, when your app starts Wireless Debugger will automatically start logging.
 See the [Sample App](https://github.com/sumnerevans/wireless-debugging/tree/master/mobile/android/WirelessDebugger/SampleApp) for an example.
 
 Including the Library
-[Sample Gradle](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-gradle.png)
+![Sample Gradle](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-gradle.png)
 
 Staring WirelessDebugger
-[Sample Main Activity](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-main-activity.png)
+![Sample Main Activity](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-main-activity.png)
 
 ### Other Options
 Wireless Debugger can also be given a time interval as an argument.  The time interval tells Wireless Debugger how frequently to send messages to the server.  The default value is 200ms.  Increasing the interval will cause Wireless Debugger to send messages less frequently, decreasing it does the opposite.  Most of the time changing the interval is not needed but with large logs or slow network connection, you may find changing the interval is beneficial.
