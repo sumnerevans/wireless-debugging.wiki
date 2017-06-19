@@ -1,5 +1,5 @@
 ## 1. Include the library in your app
-1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your `build.gradle` file.
+1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your `build.gradle` dependencies.
 
 ## 2. Setting up the Wireless Debugger
 
@@ -16,9 +16,44 @@
 
 Now, when your app starts Wireless Debugger will automatically start logging.
 
+See the [Sample App](https://github.com/sumnerevans/wireless-debugging/tree/master/mobile/android/WirelessDebugger/SampleApp) for an example.
+
+Including the Library
+[Sample Gradle](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-gradle.png)
+
+Staring WirelessDebugger
+[Sample Main Activity](https://github.com/sumnerevans/wireless-debugging/blob/android-lib/docs/screenshots/example-main-activity.png)
+
 ### Other Options
 Wireless Debugger can also be given a time interval as an argument.  The time interval tells Wireless Debugger how frequently to send messages to the server.  The default value is 200ms.  Increasing the interval will cause Wireless Debugger to send messages less frequently, decreasing it does the opposite.  Most of the time changing the interval is not needed but with large logs or slow network connection, you may find changing the interval is beneficial.
 
 Example: Sending logs every 1 second
 
     WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext(), 1000);
+
+`WirelessDebugger.start(...)` can also be given strings instead of resource IDs for the server and key.  Resource IDs are recommended.
+
+### Library Structure
+The Wireless Debugger library runs as a service in a separate process on Android.  It is started when the `.start(...)` function is called and stopped when the application stops and the task is removed.
+
+Wireless Debugger contains four primary classes, each listed below.
+
+#### WirelessDebugger.java
+- Handles starting and stopping the service.
+- Creates and manages a thread for LogReader to run on.
+
+#### LogReader.java
+- Implements runnable so that it may run on a separate thread.
+- Reads log data from Logcat output.
+- Contains a WebSocketMessenger object to which it gives logs.
+- Contains a SystemMonitor object which is read from periodically.  The data is sent directly to the WebSocketMessenger.
+
+#### WebSocketMessenger.java
+- Extends WebSocketClient to control the websocket connection.
+- Sends opening and closing messages to the server.
+- Queues logs to be sent.
+- Converts logs and device metrics to JSON objects then sends them to the server.
+
+#### SystemMonitor.java
+- Reads from /proc to obtain metrics about the system.
+- Various getters allow the caller to retrieve system information.

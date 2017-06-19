@@ -14,7 +14,7 @@ After installing Docker, all you need to do is run:
 ### Android
 *See the full guide [here](Android).*
 
-1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your build.gradle
+1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your build.gradle dependencies.
 
 2. Create a new string resource file and add the following fields, replacing server and key with the appropriate values:
 
@@ -26,6 +26,8 @@ After installing Docker, all you need to do is run:
 3. Start WirelessDebugger when your app starts by adding this line to your launcher activity’s `onCreate` method:
 
        WirelessDebugger.start(R.string.wireless_debug_server, R.string.wireless_debug_api_key, getApplicationContext());
+
+See the [Sample App](https://github.com/sumnerevans/wireless-debugging/tree/master/mobile/android/WirelessDebugger/SampleApp) for an example.
 
 ### iOS
 *See the full guide [here](iOS).*
