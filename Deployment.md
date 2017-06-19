@@ -20,7 +20,7 @@ These are the instructions for deploying the web server. Installation instructio
 3. In the `server` directory run the following commands:
 
        pip3 install -r requirements.txt
-       gem install **panini.gem**
+       gem install -g
        compass compile
 
 4. Run the server using `sudo ./widb_server.py`. **Note:** See [Server Configuration](Server-Configuration) for details on how to use the CLI.
