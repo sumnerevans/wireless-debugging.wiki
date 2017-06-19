@@ -23,7 +23,3 @@ Colorado School of Mines for the CSCI-370 course.
     - [User Management Interface](User-Management-Interface)
     - [Datastore Interface](Datastore-Interface)
 - [Web Application](Web-Application)
-- [Samples](Samples)
-    - [Sample Mobile Apps](Sample-Mobile-Apps)
-    - [Sample Web Server](Sample-Web-Server)
-    - [Sample Web App](Sample-Web-App)
