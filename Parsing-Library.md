@@ -5,9 +5,10 @@ The Parsing Library exposes a single class: `LogParser`. This class has two publ
 **`parse (raw_log_data)`**
 - **Arguments:**
     - `raw_log_data (string)`: the raw log data from the Mobile API.
+    - `os_type (string)`: the os type from which the logs came ("iOS" or "Android")
 
 - **Returns:**
-    - `dict`: A Python list of Log Entry dictionaries, each of which have the following fields:
+    - `list`: A Python list of Log Entry dictionaries, each of which have the following fields:
         - `time (datetime)`: the time the log occurred
         - `text (string)`: the text of the log
         - `tag (string)`: The tag on the log. For Android, this allows the user to specify an additional annotation to add to their log entry for organizational purposes.
@@ -15,7 +16,7 @@ The Parsing Library exposes a single class: `LogParser`. This class has two publ
 
 **`convert_line_to_html(parsed_line)`**
 - **Arguments:**
-    - `parsed_line (string)`: Parsed line of a log
+    - `parsed_line (dict)`: Parsed log entry (same format as returned by the parse function)
 - **Returns:**
     - `string`: A string containing an HTML table row which represent the log entry.
 
