@@ -8,7 +8,7 @@
 3. `cd` to the `server` directory.
 4. Install the necessary Ruby gems (for SASS):
 
-       gem install compass font-awesome-sass bootstrap-sass
+       gem install -g
 
 5. Install the necessary Python libraries. You can use `pip3 install -r requirements.txt` or use the following command:
 
