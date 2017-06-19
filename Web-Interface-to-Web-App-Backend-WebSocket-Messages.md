@@ -1,12 +1,3 @@
-The parsing library is a Python library which provides functions to parse raw logs into log entries (as Python `dict`s) and to convert those log entries to HTML.
-
-The Parsing Library exposes a single class: `LogParser`. This class has two public static functions:
-
-**`parse (raw_log_data)`**
-- **Arguments:**
-    - `raw_log_data (string)`: the raw log data from the Mobile API.
-    - `os_type (string)`: the os type from which the logs came ("iOS" or "Android")
-
 **`Associate User`**
 - **Message Type:** associateUser
 - **Payload Type**: JSON
