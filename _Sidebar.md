@@ -6,6 +6,7 @@
 - [Mobile Library](Mobile-Library)
     - [Android](Android)
     - [iOS](iOS)
+    - [WebSocket Messages](WebSocket-API-From-Mobile-to-Web-App-Backend)
 - [Development Environment Setup](Development-Environment-Setup)
     - [Project Structure](Project-Structure)
     - [Running Tests](Running-Tests)
@@ -13,3 +14,5 @@
     - [User Management Interface](User-Management-Interface)
     - [Datastore Interface](Datastore-Interface)
 - [Web Application](Web-Application)
+    - [Web App Backend to Web Interface WebSocket Messages](Web-App-Backend-to-Web-Interface-WebSocket-Messages)
+    - [Web Interface to Web App Backend WebSocket Messages](Web-Interface-to-Web-App-Backend-WebSocket-Messages)
