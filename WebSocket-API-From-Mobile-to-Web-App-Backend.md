@@ -9,7 +9,8 @@
     - `memTotal (int)`: total amount of memory available
     - `netSentPerSec (double)`: bytes sent per second over the network
     - `netReceivePerSec (double)`: bytes received per second over the network
-    - `timeStamp (int)`: the difference, measured in milliseconds, between the time of recording metrics, and midnight, January 1, 1970 UTC.  
+    - `timeStamp (int)`: the difference, measured in milliseconds, between the time of recording metrics, and midnight, January 1, 1970 UTC. 
+ 
 **`End Session`**
 - **Message Type**: endSession
 - **Payload Type**: JSON
