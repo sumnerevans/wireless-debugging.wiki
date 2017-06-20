@@ -1,5 +1,5 @@
 ## 1. Include the library in your app
-1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.0'` to your `build.gradle` dependencies.
+1. Add: `compile 'live.flume.wireless.debugger:wirelessdebugger:1.0.6'` to your `build.gradle` dependencies.
 
 ## 2. Setting up the Wireless Debugger
 
