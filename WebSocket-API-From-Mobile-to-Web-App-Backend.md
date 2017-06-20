@@ -1,3 +1,5 @@
+The Mobile library sends four WebSocket message types to the Web App: startSession, logDump, deviceMetrics, and endSession. 
+
 **`Start Session`**
 - **Message Type**: startSession
 - **Payload Type**: JSON
@@ -21,9 +23,10 @@
 
 **`Log Dump`**
 - **Message Type**: logDump
-- **Payload Type: JSON
+- **Payload Type**: JSON
 - **Purpose**: the Mobile API will send a logDump message to the Web App Backend with raw log data at an interval configured by the user of the Mobile API. Log entries in rawLogData are delimited by newline characters.
 - **Fields**:
+    - `messageType (string)`: the type of message being sent, which in this case will be `logDump`.
     - `rawLogData (string)`: the actual raw log data
     - `osType (string)`: the type of OS from which the logs are being sent. Valid values are: "Android" and "iOS".
 - **Examples**:
