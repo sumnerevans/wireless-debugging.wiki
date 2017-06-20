@@ -19,6 +19,29 @@
      }
 ```
 
+**`Log Dump`**
+- **Message Type**: logDump
+- **Payload Type: JSON
+- **Purpose**: the Mobile API will send a logDump message to the Web App Backend with raw log data at an interval configured by the user of the Mobile API. Log entries in rawLogData are delimited by newline characters.
+- **Fields**:
+    - `rawLogData (string)`: the actual raw log data
+    - `osType (string)`: the type of OS from which the logs are being sent. Valid values are: "Android" and "iOS".
+- **Examples**:
+```
+     {
+         "messageType": "logDump",
+         “osType”: “Android”,
+         "rawLogData": "05-22 11:44:31.180 7080-7080/com.google.wireless.debugging I/WiDB Example: aX: 3.0262709 aY: 2.0685902\n05-22 11:44:31.182 7080-7080/com.google.wireless.debugging I/WiDB Example: aX: 3.193911 aY: 2.3091934"
+     }
+```   
+```
+     {
+         "messageType": "logDump",
+         “osType”: “Android”,
+         "rawLogData": "05-24 12:12:49.247 23930 23930 E AndroidRuntime: FATAL EXCEPTION: main\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: Process: com.google.wireless.debugging, PID: 23930\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: \tat java.lang.reflect.Method.invokeNative(Native Method)\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: \tat java.lang.reflect.Method.invoke(Method.java:515)\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: \tat com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:796)\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: \tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:612)\n05-24 12:12:49.247 23930 23930 E AndroidRuntime: \tat dalvik.system.NativeStart.main(Native Method)"
+     }
+```
+
 **`Device Metrics`**
 - **Message Type**: deviceMetrics
 - **Payload Type**: JSON
