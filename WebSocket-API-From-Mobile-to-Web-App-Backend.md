@@ -1,4 +1,4 @@
-The Mobile library sends four WebSocket message types to the Web App: startSession, logDump, deviceMetrics, and endSession. 
+The Mobile library sends four WebSocket message types to the Web App Backend: startSession, logDump, deviceMetrics, and endSession. 
 
 **`Start Session`**
 - **Message Type**: startSession
