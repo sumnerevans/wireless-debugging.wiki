@@ -23,3 +23,5 @@ Colorado School of Mines for the CSCI-370 course.
     - [User Management Interface](User-Management-Interface)
     - [Datastore Interface](Datastore-Interface)
 - [Web Application](Web-Application)
+    - [Web App Backend to Web Interface WebSocket Messages](Web-App-Backend-to-Web-Interface-WebSocket-Messages)
+    - [Web Interface to Web App Backend WebSocket Messages](Web-Interface-to-Web-App-Backend-WebSocket-Messages)
