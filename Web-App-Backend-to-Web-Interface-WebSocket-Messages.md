@@ -1,4 +1,4 @@
-There is a single type of WebSocket message that goes from the Web App Backend to the Web Interface, and it is the information with the formatted HTML logs. 
+There is a single type of WebSocket message that goes from the Web App Backend to the Web Interface, and it is the information with the formatted HTML logs.   
 **Log Entries**
 - **Message Type**: logData
 - **Payload Type**: JSON
