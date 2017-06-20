@@ -1,6 +1,6 @@
 There is a single type of WebSocket message that goes from the Web App Backend to the Web Interface, and it is the information with the formatted HTML logs.   
 
-**Log Entries**
+**`Log Entries`**
 - **Message Type**: logData
 - **Payload Type**: JSON
 - **Purpose**: when the Web App Backend receives a logDump from the Mobile API, it will parse the log via the parsing library and then it will send a logData message to all Web Interfaces that the user is connected to.
