@@ -20,7 +20,9 @@
 
 7. Run `compass compile` to compile the SASS to CSS.
 
-8. Run `./widb_server.py` (you may have to prepend `sudo` to bind to port 80) and go to `localhost` in your browser.
+8. Copy the sample-config.yaml to config.yaml `cp sample-config.yaml config.yaml`. You may need to adjust `config.yaml` to your machine.
+
+9. Run `./widb_server.py` (you may have to prepend `sudo` to bind to port 80) and go to `localhost` in your browser.
 
 ## With Docker Compose
 **Note:** you might need to run some of these commands using `sudo`.
