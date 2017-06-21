@@ -23,8 +23,11 @@ These are the instructions for deploying the web server. Installation instructio
        gem install -g
        compass compile
 
-4. Run the server using `sudo ./widb_server.py`. **Note:** See [Server Configuration](Server-Configuration) for details on how to use the CLI.
-5. Verify that the server is running by going to `localhost` in your browser.
+
+4. Copy the sample-config.yaml to config.yaml `cp sample-config.yaml config.yaml`. You may need to adjust `config.yaml` to your machine.
+
+5. Run the server using `sudo ./widb_server.py`. **Note:** See [Server Configuration](Server-Configuration) for details on how to use the CLI.
+6. Verify that the server is running by going to `localhost` in your browser.
 
 ## Deploying Onto Cloud Platforms
 
